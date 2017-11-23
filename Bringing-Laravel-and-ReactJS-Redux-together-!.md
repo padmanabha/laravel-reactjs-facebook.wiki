@@ -7,23 +7,25 @@ Basic ReactJS Concepts and JSX &ES6
 Installation:
 Git clone https://github.com/padmanabha/laravel-reactjs-facebook.git 
 
-Set your virtual host to public folder in Apache (httpd-vhosts.conf) 
-<VirtualHost *:80>
-    DocumentRoot "path\to\public"
-    ServerName your.localdomain                  \\app url will be  http://your.localdomain 
-</VirtualHost>
+Set your virtual host to public folder in Apache (httpd-vhosts.conf)
+ 
+* <VirtualHost *:80>
+*     DocumentRoot "path\to\public"
+*     ServerName your.localdomain                  \\app url will be  http://your.localdomain 
+* </VirtualHost>
 
-cd \public folder and run
-npm install
+* cd \public folder
+run npm install
 
-To start development on webpack dev server run 
+* To start development on webpack dev server run 
 npm start
 
-To start development on Apache on dev mode run
+* To start development on Apache on dev mode run
 npm run watch
 
-To build production version on test on Apache run
-npm run build:prod
+* To build production version on test on Apache run
+Npm run build:prod
+
 
 Description
 Laravel 5.x does provide package to compile our assets (I,e js and css, scss) please refer the blow link for the docs 
